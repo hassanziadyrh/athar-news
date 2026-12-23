@@ -49,22 +49,5 @@
   "breaking": false,
   "featured": false,
   "createdAt": "2026-12-15T20:23:00+03:00"
- },
- {
-  "id": "1765800000005",
-  "type": "video",
-  "title": "خبر دولي تجريبي بفيديو من يوتيوب",
-  "summary": "ملخص قصير للخبر التجريبي يظهر في البطاقة وفي السلايدر.",
-  "body": "هذا نص تجريبي لمتن الخبر.\nيمكنك حذف هذه الأخبار التجريبية وإضافة أخبارك من لوحة الإدارة.",
-  "category": "دولي",
-  "author": "أثر نيوز",
-  "image": "media/images/sample-6.webp",
-  "images": [
-   "media/images/sample-6.webp"
-  ],
-  "video": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
-  "breaking": false,
-  "featured": false,
-  "createdAt": "2026-12-15T17:50:00+03:00"
  }
 ]
