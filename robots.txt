@@ -1,3 +1,3 @@
 User-agent: *
 Disallow: /admin.html
-Sitemap: https://hassanalqaisih-lang.github.io/athar-news/sitemap.xml
+Sitemap: https://hassanziadyrh.github.io/athar-news/sitemap.xml
