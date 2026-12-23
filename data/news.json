@@ -15,22 +15,5 @@
   "breaking": true,
   "featured": true,
   "createdAt": "2026-12-16T00:55:00+03:00"
- },
- {
-  "id": "1765800000002",
-  "type": "image",
-  "title": "خبر عربي تجريبي لعرض البطاقات في الشبكة",
-  "summary": "ملخص قصير للخبر التجريبي يظهر في البطاقة وفي السلايدر.",
-  "body": "هذا نص تجريبي لمتن الخبر.\nيمكنك حذف هذه الأخبار التجريبية وإضافة أخبارك من لوحة الإدارة.",
-  "category": "عربي",
-  "author": "أثر نيوز",
-  "image": "media/images/sample-3.webp",
-  "images": [
-   "media/images/sample-3.webp"
-  ],
-  "video": "",
-  "breaking": false,
-  "featured": false,
-  "createdAt": "2026-12-15T23:47:00+03:00"
  }
 ]
