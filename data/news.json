@@ -1,0 +1,104 @@
+[
+ {
+  "id": "1765800000000",
+  "type": "image",
+  "title": "هذا خبر تجريبي لعرض شكل الخبر الرئيسي في الموقع",
+  "summary": "ملخص قصير للخبر التجريبي يظهر في البطاقة وفي السلايدر.",
+  "body": "هذا نص تجريبي لمتن الخبر.\nيمكنك حذف هذه الأخبار التجريبية وإضافة أخبارك من لوحة الإدارة.",
+  "category": "محلي",
+  "author": "أثر نيوز",
+  "image": "media/images/sample-1.webp",
+  "images": [
+   "media/images/sample-1.webp"
+  ],
+  "video": "",
+  "breaking": true,
+  "featured": true,
+  "createdAt": "2026-12-16T00:55:00+03:00"
+ },
+ {
+  "id": "1765800000001",
+  "type": "image",
+  "title": "خبر تجريبي عن الاقتصاد يمكن حذفه من لوحة الإدارة",
+  "summary": "ملخص قصير للخبر التجريبي يظهر في البطاقة وفي السلايدر.",
+  "body": "هذا نص تجريبي لمتن الخبر.\nيمكنك حذف هذه الأخبار التجريبية وإضافة أخبارك من لوحة الإدارة.",
+  "category": "اقتصاد",
+  "author": "أثر نيوز",
+  "image": "media/images/sample-2.webp",
+  "images": [
+   "media/images/sample-2.webp"
+  ],
+  "video": "",
+  "breaking": false,
+  "featured": false,
+  "createdAt": "2026-12-16T00:38:00+03:00"
+ },
+ {
+  "id": "1765800000002",
+  "type": "image",
+  "title": "خبر عربي تجريبي لعرض البطاقات في الشبكة",
+  "summary": "ملخص قصير للخبر التجريبي يظهر في البطاقة وفي السلايدر.",
+  "body": "هذا نص تجريبي لمتن الخبر.\nيمكنك حذف هذه الأخبار التجريبية وإضافة أخبارك من لوحة الإدارة.",
+  "category": "عربي",
+  "author": "أثر نيوز",
+  "image": "media/images/sample-3.webp",
+  "images": [
+   "media/images/sample-3.webp"
+  ],
+  "video": "",
+  "breaking": false,
+  "featured": false,
+  "createdAt": "2026-12-15T23:47:00+03:00"
+ },
+ {
+  "id": "1765800000003",
+  "type": "image",
+  "title": "خبر رياضي تجريبي مع صورة",
+  "summary": "ملخص قصير للخبر التجريبي يظهر في البطاقة وفي السلايدر.",
+  "body": "هذا نص تجريبي لمتن الخبر.\nيمكنك حذف هذه الأخبار التجريبية وإضافة أخبارك من لوحة الإدارة.",
+  "category": "رياضة",
+  "author": "أثر نيوز",
+  "image": "media/images/sample-4.webp",
+  "images": [
+   "media/images/sample-4.webp"
+  ],
+  "video": "",
+  "breaking": true,
+  "featured": false,
+  "createdAt": "2026-12-15T22:22:00+03:00"
+ },
+ {
+  "id": "1765800000004",
+  "type": "image",
+  "title": "خبر فني تجريبي لعرض القسم",
+  "summary": "ملخص قصير للخبر التجريبي يظهر في البطاقة وفي السلايدر.",
+  "body": "هذا نص تجريبي لمتن الخبر.\nيمكنك حذف هذه الأخبار التجريبية وإضافة أخبارك من لوحة الإدارة.",
+  "category": "فن",
+  "author": "أثر نيوز",
+  "image": "media/images/sample-5.webp",
+  "images": [
+   "media/images/sample-5.webp"
+  ],
+  "video": "",
+  "breaking": false,
+  "featured": false,
+  "createdAt": "2026-12-15T20:23:00+03:00"
+ },
+ {
+  "id": "1765800000005",
+  "type": "video",
+  "title": "خبر دولي تجريبي بفيديو من يوتيوب",
+  "summary": "ملخص قصير للخبر التجريبي يظهر في البطاقة وفي السلايدر.",
+  "body": "هذا نص تجريبي لمتن الخبر.\nيمكنك حذف هذه الأخبار التجريبية وإضافة أخبارك من لوحة الإدارة.",
+  "category": "دولي",
+  "author": "أثر نيوز",
+  "image": "media/images/sample-6.webp",
+  "images": [
+   "media/images/sample-6.webp"
+  ],
+  "video": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+  "breaking": false,
+  "featured": false,
+  "createdAt": "2026-12-15T17:50:00+03:00"
+ }
+]

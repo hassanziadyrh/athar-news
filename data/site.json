@@ -1,0 +1,39 @@
+{
+ "name": "أثر نيوز",
+ "nameEn": "ATHAR NEWS",
+ "tagline": "الخبر كما هو… لحظة بلحظة",
+ "about": "وكالة أثر نيوز الإخبارية — نغطي الأخبار المحلية والعربية والدولية بسرعة ومصداقية، على مدار الساعة.",
+ "color": "#D7141A",
+ "email": "hassanalqaisih@gmail.com",
+ "whatsapp": "9647770211173",
+ "categories": [
+  "سياسة",
+  "محلي",
+  "أمن",
+  "اقتصاد",
+  "رياضة",
+  "عربي",
+  "دولي",
+  "تقارير",
+  "فن"
+ ],
+ "ticker": [
+  "تابعونا على مدار الساعة لآخر الأخبار",
+  "أرسلوا أخباركم عبر واتساب"
+ ],
+ "social": {
+  "facebook": "",
+  "instagram": "",
+  "youtube": "",
+  "tiktok": "",
+  "x": "",
+  "telegram": ""
+ },
+ "logo": "assets/img/logo.svg",
+ "github": {
+  "owner": "hassanalqaisih-lang",
+  "repo": "athar-news",
+  "branch": "main"
+ },
+ "live": ""
+}
